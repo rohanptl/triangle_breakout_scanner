@@ -1,4 +1,4 @@
-# Triangle Breakout Scan - 2026-12-22
+# Triangle Breakout Scan - 2026-12-23
 
 ## Top ETF Candidates
 
