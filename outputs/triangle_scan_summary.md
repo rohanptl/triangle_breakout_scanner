@@ -1,22 +1,27 @@
-# Triangle Breakout Scan - 2026-12-24
+# Triangle Breakout Scan - 2026-12-25
 
 ## Top ETF Candidates
 
 | ticker   | setup_state        |   score |   last_close |   resistance |   breakout_pct |   pivot_touch_count |   bb_width_pctile |   breakout_volume_ratio | volume_confirmed   |
 |:---------|:-------------------|--------:|-------------:|-------------:|---------------:|--------------------:|------------------:|------------------------:|:-------------------|
-| WCLD     | fresh_breakout     |      88 |        42.46 |        42.02 |           1.05 |                   3 |              13.5 |                    0.53 | False              |
-| JEPI     | testing_resistance |      81 |        56.77 |        57    |          -0.41 |                   5 |              88.5 |                  nan    | False              |
-| IGV      | below_resistance   |      75 |       103.58 |       108.8  |          -4.8  |                   4 |              33.3 |                  nan    | False              |
-| MOAT     | fresh_breakout     |      74 |       111.35 |       106.67 |           4.39 |                   3 |              56   |                    1.44 | True               |
-| XLP      | fresh_breakout     |      73 |        88.37 |        87.47 |           1.02 |                   5 |              72.2 |                    1.29 | False              |
+| WCLD     | fresh_breakout     |      88 |        42.99 |        42.02 |           2.31 |                   3 |              12.7 |                    0.53 | False              |
+| JEPI     | testing_resistance |      88 |        57.06 |        57    |           0.1  |                   5 |              89.7 |                  nan    | False              |
+| EWL      | near_resistance    |      77 |        63.31 |        64.39 |          -1.68 |                   5 |              76.2 |                  nan    | False              |
+| DGRO     | fresh_breakout     |      76 |        79.43 |        78.59 |           1.07 |                   5 |              88.9 |                    0.46 | False              |
+| IGV      | below_resistance   |      75 |       104.87 |       108.8  |          -3.62 |                   4 |              29.8 |                  nan    | False              |
+| XLF      | near_resistance    |      70 |        56.1  |        57.34 |          -2.16 |                   5 |              93.3 |                  nan    | False              |
 
 ## Top Stock Candidates
 
-| ticker   | setup_state      |   score |   last_close |   resistance |   breakout_pct |   pivot_touch_count |   bb_width_pctile |   breakout_volume_ratio | volume_confirmed   |
-|:---------|:-----------------|--------:|-------------:|-------------:|---------------:|--------------------:|------------------:|------------------------:|:-------------------|
-| COST     | fresh_breakout   |      83 |      1046.57 |       995.83 |           5.1  |                   5 |              75.8 |                    1.13 | False              |
-| NUE      | fresh_breakout   |      80 |       274.08 |       267.83 |           2.33 |                   3 |              56.7 |                    1.19 | False              |
-| HEI      | near_resistance  |      77 |       346.37 |       354.57 |          -2.31 |                   3 |              23.4 |                    1.15 | False              |
-| PH       | below_resistance |      75 |       954.22 |      1025.44 |          -6.95 |                   4 |              24.2 |                  nan    | False              |
+| ticker   | setup_state        |   score |   last_close |   resistance |   breakout_pct |   pivot_touch_count |   bb_width_pctile |   breakout_volume_ratio | volume_confirmed   |
+|:---------|:-------------------|--------:|-------------:|-------------:|---------------:|--------------------:|------------------:|------------------------:|:-------------------|
+| HCA      | testing_resistance |      88 |       515.47 |       515.51 |          -0.01 |                   5 |              52.8 |                  nan    | False              |
+| BRO      | testing_resistance |      86 |        74.2  |        74.7  |          -0.67 |                   5 |              30.2 |                  nan    | False              |
+| COST     | fresh_breakout     |      83 |      1051.81 |       995.83 |           5.62 |                   5 |              74.2 |                    1.04 | False              |
+| NUE      | fresh_breakout     |      80 |       275.76 |       267.83 |           2.96 |                   3 |              60.3 |                    1.19 | False              |
+| AAPL     | testing_resistance |      79 |       345.67 |       346.48 |          -0.23 |                   4 |              57.9 |                  nan    | False              |
+| HEI      | near_resistance    |      77 |       348.14 |       354.57 |          -1.81 |                   3 |              20.2 |                    1.15 | False              |
+| PH       | below_resistance   |      75 |       955.7  |      1025.44 |          -6.8  |                   4 |              16.7 |                  nan    | False              |
+| WRB      | fresh_breakout     |      75 |        74.86 |        71.57 |           4.6  |                   3 |              69.4 |                    0.94 | False              |
 
 Generated by GitHub Actions.
