@@ -1,27 +1,29 @@
-# Triangle Breakout Scan - 2026-12-26
+# Triangle Breakout Scan - 2026-12-29
 
 ## Top ETF Candidates
 
 | ticker   | setup_state        |   score |   last_close |   resistance |   breakout_pct |   pivot_touch_count |   bb_width_pctile |   breakout_volume_ratio | volume_confirmed   |
 |:---------|:-------------------|--------:|-------------:|-------------:|---------------:|--------------------:|------------------:|------------------------:|:-------------------|
-| WCLD     | fresh_breakout     |      88 |        42.99 |        42.02 |           2.31 |                   3 |              12.7 |                    0.53 | False              |
-| JEPI     | testing_resistance |      88 |        57.06 |        57    |           0.1  |                   5 |              89.7 |                  nan    | False              |
-| EWL      | near_resistance    |      77 |        63.31 |        64.39 |          -1.68 |                   5 |              76.2 |                  nan    | False              |
-| DGRO     | fresh_breakout     |      76 |        79.43 |        78.59 |           1.07 |                   5 |              88.9 |                    0.46 | False              |
-| IGV      | below_resistance   |      75 |       104.87 |       108.8  |          -3.62 |                   4 |              29.8 |                  nan    | False              |
-| XLF      | near_resistance    |      70 |        56.1  |        57.34 |          -2.16 |                   5 |              93.3 |                  nan    | False              |
+| PPH      | fresh_breakout     |      83 |       117.66 |       113.65 |           3.53 |                   4 |              70.2 |                    1.58 | True               |
+| JEPI     | testing_resistance |      83 |        57.13 |        57    |           0.22 |                   5 |              90.5 |                  nan    | False              |
+| DGRO     | fresh_breakout     |      81 |        79.52 |        78.77 |           0.95 |                   5 |              87.3 |                    0.46 | False              |
+| XLP      | fresh_breakout     |      79 |        89.29 |        87.51 |           2.03 |                   4 |              67.9 |                    0.72 | False              |
+| EWL      | near_resistance    |      72 |        62.96 |        64.39 |          -2.22 |                   5 |              73   |                  nan    | False              |
+| IGV      | below_resistance   |      70 |       104.21 |       108.8  |          -4.22 |                   4 |              31   |                  nan    | False              |
 
 ## Top Stock Candidates
 
 | ticker   | setup_state        |   score |   last_close |   resistance |   breakout_pct |   pivot_touch_count |   bb_width_pctile |   breakout_volume_ratio | volume_confirmed   |
 |:---------|:-------------------|--------:|-------------:|-------------:|---------------:|--------------------:|------------------:|------------------------:|:-------------------|
-| HCA      | testing_resistance |      88 |       515.47 |       515.51 |          -0.01 |                   5 |              52.8 |                  nan    | False              |
-| BRO      | testing_resistance |      86 |        74.2  |        74.7  |          -0.67 |                   5 |              30.2 |                  nan    | False              |
-| COST     | fresh_breakout     |      83 |      1051.81 |       995.83 |           5.62 |                   5 |              74.2 |                    1.04 | False              |
-| NUE      | fresh_breakout     |      80 |       275.76 |       267.83 |           2.96 |                   3 |              60.3 |                    1.19 | False              |
-| AAPL     | testing_resistance |      79 |       345.67 |       346.48 |          -0.23 |                   4 |              57.9 |                  nan    | False              |
-| HEI      | near_resistance    |      77 |       348.14 |       354.57 |          -1.81 |                   3 |              20.2 |                    1.15 | False              |
-| PH       | below_resistance   |      75 |       955.7  |      1025.44 |          -6.8  |                   4 |              16.7 |                  nan    | False              |
-| WRB      | fresh_breakout     |      75 |        74.86 |        71.57 |           4.6  |                   3 |              69.4 |                    0.94 | False              |
+| BRO      | testing_resistance |      96 |        74.33 |        74.7  |          -0.5  |                   5 |              20.2 |                  nan    | False              |
+| RTX      | fresh_breakout     |      88 |       210.25 |       204.84 |           2.64 |                   3 |              23.4 |                    0.62 | False              |
+| HCA      | testing_resistance |      88 |       513.82 |       515.51 |          -0.33 |                   5 |              62.3 |                  nan    | False              |
+| AMGN     | testing_resistance |      83 |       474.83 |       481.21 |          -1.33 |                   3 |               5.2 |                  nan    | False              |
+| PH       | below_resistance   |      80 |       958.17 |      1025.44 |          -6.56 |                   4 |              12.3 |                  nan    | False              |
+| WRB      | fresh_breakout     |      80 |        74.9  |        71.57 |           4.65 |                   3 |              56   |                    1.11 | False              |
+| NUE      | fresh_breakout     |      80 |       278.66 |       269.6  |           3.36 |                   3 |              67.9 |                    0.62 | False              |
+| COST     | fresh_breakout     |      79 |      1053.08 |       997.93 |           5.53 |                   4 |              71   |                    1.21 | False              |
+| PGR      | below_resistance   |      76 |       231.1  |       239.86 |          -3.65 |                   3 |              13.9 |                  nan    | False              |
+| ABT      | below_resistance   |      76 |       107.52 |       116.62 |          -7.8  |                   3 |               7.1 |                  nan    | False              |
 
 Generated by GitHub Actions.
