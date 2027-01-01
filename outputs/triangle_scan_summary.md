@@ -1,30 +1,25 @@
-# Triangle Breakout Scan - 2026-12-31
+# Triangle Breakout Scan - 2027-01-01
 
 ## Top ETF Candidates
 
 | ticker   | setup_state        |   score |   last_close |   resistance |   breakout_pct |   pivot_touch_count |   bb_width_pctile |   breakout_volume_ratio | volume_confirmed   |
 |:---------|:-------------------|--------:|-------------:|-------------:|---------------:|--------------------:|------------------:|------------------------:|:-------------------|
-| JEPI     | testing_resistance |      76 |        56.71 |        57    |          -0.51 |                   5 |              91.3 |                  nan    | False              |
-| IGV      | near_resistance    |      73 |       105.59 |       108.8  |          -2.95 |                   4 |              38.5 |                  nan    | False              |
-| DGRO     | fresh_breakout     |      71 |        78.83 |        78.77 |           0.07 |                   5 |              86.5 |                    0.46 | False              |
+| DGRO     | testing_resistance |      71 |        78.27 |        78.77 |          -0.64 |                   5 |              83.7 |                    0.46 | False              |
 
 ## Top Stock Candidates
 
 | ticker   | setup_state        |   score |   last_close |   resistance |   breakout_pct |   pivot_touch_count |   bb_width_pctile |   breakout_volume_ratio | volume_confirmed   |
 |:---------|:-------------------|--------:|-------------:|-------------:|---------------:|--------------------:|------------------:|------------------------:|:-------------------|
-| WRB      | fresh_breakout     |      96 |        74.79 |        71.57 |           4.5  |                   3 |              49.6 |                    1.97 | True               |
-| TMO      | fresh_breakout     |      91 |       724.79 |       713.32 |           1.61 |                   4 |              42.1 |                    0.72 | False              |
-| RTX      | fresh_breakout     |      88 |       209.3  |       204.84 |           2.18 |                   3 |              22.6 |                    0.62 | False              |
-| HCA      | testing_resistance |      88 |       512.19 |       515.51 |          -0.64 |                   5 |              69.4 |                  nan    | False              |
-| MA       | testing_resistance |      87 |       676.52 |       681.99 |          -0.8  |                   3 |              37.7 |                    0.31 | False              |
-| BRO      | near_resistance    |      86 |        73.23 |        74.98 |          -2.34 |                   4 |              15.5 |                  nan    | False              |
-| PH       | below_resistance   |      80 |       950.96 |      1025.44 |          -7.26 |                   4 |              11.5 |                  nan    | False              |
-| NUE      | fresh_breakout     |      80 |       278.15 |       269.6  |           3.17 |                   3 |              75   |                    0.62 | False              |
-| GILD     | fresh_breakout     |      79 |       164.59 |       153.41 |           7.29 |                   3 |              82.1 |                    1.5  | True               |
-| COST     | fresh_breakout     |      79 |      1053.83 |       997.93 |           5.6  |                   4 |              69   |                    1.01 | False              |
-| AMGN     | near_resistance    |      77 |       472.89 |       481.21 |          -1.73 |                   3 |               3.6 |                  nan    | False              |
-| AJG      | below_resistance   |      76 |       284.88 |       293.87 |          -3.06 |                   3 |              15.1 |                  nan    | False              |
-| PGR      | below_resistance   |      76 |       231.75 |       239.86 |          -3.38 |                   3 |              20.6 |                  nan    | False              |
-| ABT      | below_resistance   |      76 |       111.44 |       116.62 |          -4.44 |                   3 |              19   |                  nan    | False              |
+| TMO      | fresh_breakout     |      91 |       720.36 |       713.32 |           0.99 |                   4 |              43.7 |                    0.72 | False              |
+| RTX      | fresh_breakout     |      88 |       207.66 |       204.84 |           1.37 |                   3 |              24.2 |                    0.62 | False              |
+| HCA      | testing_resistance |      88 |       508.76 |       515.51 |          -1.31 |                   5 |              65.9 |                  nan    | False              |
+| WRB      | fresh_breakout     |      86 |        74.6  |        71.57 |           4.23 |                   3 |              46   |                    1.97 | True               |
+| NUE      | fresh_breakout     |      80 |       273.97 |       269.03 |           1.83 |                   3 |              75.8 |                    0.62 | False              |
+| CVX      | testing_resistance |      80 |       215.87 |       217.83 |          -0.9  |                   3 |              75.8 |                  nan    | False              |
+| COST     | fresh_breakout     |      79 |      1051.37 |       997.93 |           5.36 |                   4 |              66.7 |                    0.84 | False              |
+| AMGN     | near_resistance    |      77 |       470.33 |       481.21 |          -2.26 |                   3 |               3.2 |                  nan    | False              |
+| AJG      | below_resistance   |      76 |       282.79 |       293.87 |          -3.77 |                   3 |              13.1 |                  nan    | False              |
+| PGR      | below_resistance   |      76 |       230.18 |       239.86 |          -4.04 |                   3 |              21   |                  nan    | False              |
+| BRO      | near_resistance    |      76 |        72.91 |        74.98 |          -2.76 |                   4 |               8.7 |                  nan    | False              |
 
 Generated by GitHub Actions.
